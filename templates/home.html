@@ -37,9 +37,9 @@
   <!-- Hero Section -->
 <section class="section text-center">
   <h1 class="display-4 fw-bold">Teyi Guillaume Lawson-Somadje</h1>
-  <p class="lead text-secondary">Développeur Web • Django & Bootstrap</p>
+  <p class="lead text-primary">Développeur Web • Django & Bootstrap</p>
   <a href="#contact" class="btn btn-custom mt-3 px-4 py-2">Me contacter</a>
-  <a href="https://github.com/teyi12" target="_blank" class="btn btn-custom mt-3 px-4 py-2 ms-2">
+  <a href="https://github.com/teyi12/" target="_blank" class="btn btn-custom mt-3 px-4 py-2 ms-2">
   <i class="fab fa-github me-2"></i> Mon GitHub
   </a>
   <a href="https://www.linkedin.com/in/Teyi Guillaume Lawson-Somadje/" target="_blank" class="btn btn-linkedin mt-3 px-4 py-2 ms-2">
@@ -65,8 +65,7 @@
     </div>
   </section>
 
-  <!-- Projets -->
- <!-- Projets -->
+
 <!-- Projets -->
 <section class="section container">
   <h2 class="mb-4">Projets</h2>
@@ -75,7 +74,7 @@
     <div class="col-md-6">
       <div class="card p-3">
         {% if project.image %}
-          <img src="{{ project.image }}" alt="{{ project.title }}" class="img-fluid rounded mb-3">
+          <img src="{{ project.image }}" alt="{{ project.title }}" class="img-fluid rounded mb-3" style="max-width:60px; height:auto; margin-top:5px;">
         {% endif %}
         <h3 class="h5 fw-bold">{{ project.title }}</h3>
         <p class="text-secondary">{{ project.description }}</p>
